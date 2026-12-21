@@ -25,6 +25,8 @@ Welcome to our curated list of free coding resources. Whether you're a beginner 
 - [FreeCodeCamp - Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design/) - Learn HTML and CSS by building projects.
 
 ### JavaScript
+
+- [Common JSON Parse Errors and How to Fix Them (BestJSON)](https://bestjson.com/learn/fix-json-parse-errors) - A short reference to JSON quotes, commas, arrays, escaped strings, and reviewing repairs.
 - [Eloquent JavaScript](https://eloquentjavascript.net/) - A free book to learn JavaScript.
 - [JavaScript.info](https://javascript.info/) - Modern JavaScript tutorial.
 - [FreeCodeCamp - JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/) - Interactive JavaScript curriculum.
